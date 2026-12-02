@@ -1,21 +1,22 @@
 <h1 align="center">Hi 👋, I'm Krishna S B</h1>
-<h3 align="center">Aspiring Software Engineer | Problem Solver | Tech Explorer</h3>
+<h3 align="center">Aspiring Software Engineer | Python Enthusiasist | Tech Explorer</h3>
 
-- 🔭 I’m currently working on ****
-- 🌱 I’m currently learning **Artificial intelligence**
-- 👯 I’m looking to collaborate on **Full-Stack Development**
-- 💬 Ask me about **Problem Solving, Math Logic & Reasoning**
+- 🔭 I'm currently working on AI-powered applications 
+- 🌱 I'm currently exploring Generative AI, Agentic AI, Machine Learning & Full-Stack Development
+- 👯 I'm looking to collaborate on AI/ML, GenAI and Full-Stack Development projects
+- 💬 Ask me about Python, DSA, Problem Solving and Logical Reasoning
 - 📫 Reach me on **LinkedIn**: https://www.linkedin.com/in/krishna-sb
-
+  
 ---
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://www.linkedin.com/in/krishna-s-b" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
+  <a href="https://www.linkedin.com/in/krishna-sb" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="40" width="40" />
   </a>
   <a href="https://www.leetcode.com/krishna_0911" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="40" width="40" />
   </a>
 
   <img align="right" width="250" src="https://media2.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
@@ -32,7 +33,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="48"/>
   <img src="https://img.icons8.com/color/48/html-5.png" width="48"/>
   <img src="https://img.icons8.com/color/48/css3.png" width="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45"/>
  
    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="48"/>
  <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/be200373-491b-40d2-84bc-c37f93f63be6" />
@@ -46,8 +47,8 @@
   <img width="48" height="48" src="https://img.icons8.com/color/48/matplotlib.png" alt="matplotlib"/>
   <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/075673f3-9e26-4526-a527-765b935e7f9d" />
 
-<img width="48" height="40" alt="image" src="https://github.com/user-attachments/assets/dee15463-4163-4e0b-abec-bcbe0ddebc98" />
-<img width="48" height="40" alt="image" src="https://github.com/user-attachments/assets/dc5a2dfd-7783-425f-8b5c-e371347becc4" />
+<img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/dee15463-4163-4e0b-abec-bcbe0ddebc98" />
+<img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/dc5a2dfd-7783-425f-8b5c-e371347becc4" />
 
 
  <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/21748f19-b63b-4019-baa8-e403b33a462b" />
@@ -73,9 +74,7 @@
 ---
 
 <h3 align="center">🔥 GitHub Activity</h3>
-<p><img src="https://github-readme-activity-graph.vercel.app/graph?username=0xk-h&v=4&bg_color=000000&color=ffffff&line=00ff11&point=00ff11&area=true&hide_border=true""/>
-</p>
----
+
 
 <h3 align="center">⭐ GitHub Summary</h3>
 
@@ -93,3 +92,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=krishnasb09&theme=github_dark" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=krishnasb09&theme=github_dark&utcOffset=5" />
 </p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=krishnasb09&theme=github-dark-blue&hide_border=true"/></p>
+
+
+
